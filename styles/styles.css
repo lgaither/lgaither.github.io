@@ -393,4 +393,48 @@ tbody tr:nth-child(even) {
         font-size: 0.9em;
     }
 
+    /* Adjust special event countdown on smaller screens */
+    .special-event {
+        padding: 15px;
+    }
+
+    #timer {
+        font-size: 1em;
+        padding: 12px;
+    }
+}
+
+/* Special event countdown section */
+.special-event {
+    background-color: #33251D;
+    color: #F1E5C8;
+    padding: 25px;
+    margin: 25px 0;
+    border: 4px solid #C9A65A;
+    text-align: center;
+}
+
+
+/* Special event heading */
+.special-event h2 {
+    color: #E1C77A;
+}
+
+
+/* Special event subheading */
+.special-event h3 {
+    color: #F1E5C8;
+}
+
+
+/* JavaScript countdown timer */
+#timer {
+    background-color: #26352B;
+    color: #E1C77A;
+    border: 2px solid #C9A65A;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 600px;
+    font-size: 1.3em;
+    font-weight: bold;
 }
