@@ -438,3 +438,11 @@ tbody tr:nth-child(even) {
     font-size: 1.3em;
     font-weight: bold;
 }
+
+#map {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    border: 2px solid #555;
+    margin: 20px auto;
+}
